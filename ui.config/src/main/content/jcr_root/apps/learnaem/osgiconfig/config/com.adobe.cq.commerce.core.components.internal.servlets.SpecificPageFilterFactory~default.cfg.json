@@ -1,0 +1,3 @@
+{
+  "sling.filter.pattern": "/content/learnaem/.*?/(category-page|product-page)"
+}
